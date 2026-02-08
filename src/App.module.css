@@ -1,0 +1,10 @@
+.app {
+  min-height: 100vh;
+  width: 100%;
+}
+.sun {
+  background-color: #fff;
+}
+.moon {
+  background-color: #202c37;
+}

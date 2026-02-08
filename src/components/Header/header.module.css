@@ -1,0 +1,43 @@
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 5%;
+  height: 80px;
+  h1 {
+    font-weight: 800;
+    font-size: 24px;
+    color: #111517;
+  }
+}
+.icons {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  img {
+    background-color: hsl(0, 0%, 99%);
+    width: 30px;
+    border-radius: 8px;
+    padding: 5px;
+    cursor: pointer;
+  }
+  span {
+    color: #111517;
+    font-size: 20px;
+  }
+}
+
+ .sun {
+    background-color: #fff;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    img {
+      background-color:#2b3945;
+    }
+  }
+  .moon {
+    background-color:#2b3945;
+    box-shadow: hsla(0, 0%, 96%, .2) 0 0 8px;;
+    h1, span {
+      color:#fff;
+    }
+  }
