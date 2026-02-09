@@ -39,7 +39,7 @@ const Form = ({ setCoutrChange }: typePropsForm) => {
           id="free-solo-demo"
           freeSolo
           options={data.map((option) => option.name.common)}
-          onInputChange={(event, value) => {
+          onInputChange={(_, value) => {
             setCoutrChange(value);
           }}
           renderInput={(params) => (
